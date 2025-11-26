@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Recommendation App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-orange-50 to-amber-50 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+        <header class="text-center mb-8">
+            <h1 class="text-5xl font-bold text-orange-600 mb-2">🍳 Recipe Recommender</h1>
+            <p class="text-gray-600">Select a mode and discover delicious recipes!</p>
+        </header>
+
+        <!-- Mode Selection Section -->
+        <div id="modeSelection" class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Choose Your Cooking Mode</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4" id="modesContainer">
+                <!-- Modes will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Recipe Display Section -->
+        <div id="recipeDisplay" class="bg-white rounded-lg shadow-lg p-6 hidden">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-semibold text-gray-800" id="recipeModeTitle"></h2>
+                <button id="backBtn" class="bg-gray-500 hover:bg-gray-600 text-white px-4 py-2 rounded-lg transition duration-200">
+                    ← Back to Modes
+                </button>
+            </div>
+            
+            <div id="recipesContainer" class="space-y-6">
+                <!-- Recipes will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="hidden text-center py-8">
+            <div class="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-orange-600"></div>
+            <p class="mt-4 text-gray-600">Loading recipes...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
